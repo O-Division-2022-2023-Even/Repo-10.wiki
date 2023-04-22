@@ -1,2 +1,2 @@
-|Sl.no|
-|-----|
+|Sl.no| Components or parts used|
+|-----|-------------------------|
