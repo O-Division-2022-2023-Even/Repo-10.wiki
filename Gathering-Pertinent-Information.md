@@ -1,3 +1,5 @@
-|Sl.no| Components or Parts used | Working Principle Identified | Links|
-|-----|--------------------------|------------------------------|---------------------------|
-
+|Sl.no| Name| Components or Parts used(Electronics)| Components or Parts used(Mechanical)| Working Principle Identified | Links|
+|-----|-----|-------------------------------------|------------------------------------|------------------------------|------|
+|1.|   |Arduino nano, Nema17 Stepper, A4988 driver,0.96"OLED Display, Switch| Drill Chunk, 626ZZ Bearing| The Arduino is used as a controller for controlling the speed of the motor which unwinds the wire and unwinded wire is winded to to wire mold based on the number of turns set on OLED Display|https://youtube.be/05jpsSEF_Qs|
+|2.|Meghana |Arduino mega 2560,CNC Sheild, A4988 Stepper Motor Driver, Nema17 stepper motor,Gear motor| Thread rod(M5),Shaft(8mm),Ball Bearing(8mm)|The Gear motor rotates the wire containing mold to rotate and the wire is wound around the thread rod to secure the required coil in required number of turns|https://youtube.be/rYtblvKxlvc|
+|3.|    |Arduino mega 2560,A4988 stepper drive,12V DC motor,Stepper motor,Toggle switch,IR sensor|Conveyor Belt,coil feeder|The principle coil containing wire is set to rotate, the conveyor belt which is connected to hollow 3D-printed feeder is also set to rotate and the wire gets winded around it|https://youtube.be/V7duQAd-BmQ|
