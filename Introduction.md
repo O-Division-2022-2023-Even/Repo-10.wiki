@@ -1,11 +1,4 @@
-# 1.Introduction
-# 1.1 Engineering Exploration
-## 1.2 Course Project Data
-### 1.3 Student Information
-
-Welcome to Engineering Exploration Project
-
-Team No:10
+## Team No:10
 
 |SI.NO|Name of the student|Student USN|Roll number|Department|
 |-----|-------------------|-----------|-----------|----------|
