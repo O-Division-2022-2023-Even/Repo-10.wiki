@@ -22,3 +22,4 @@ Automatic winding machine for winds copper wire on the poles of stators.
 |17.|Does the machine have to be lightweight?|Yes|✓|||
 |18.|Should the device sense the the wire before winding?|Yes||✓||
 |19.|Should the device take input for number of poles for the stator?|Yes||✓||
+
