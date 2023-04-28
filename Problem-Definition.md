@@ -1,1 +1,2 @@
-Problem definition v1
+Need statement:
+Automatic winding machine
